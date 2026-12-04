@@ -32,6 +32,9 @@ An [awesome](https://github.com/sindresorhus/awesome) list of longevity resource
 - [Biohacker Wiki](https://biohackerwiki.com): Open wiki grading the human evidence for supplements, lifestyle protocols and drugs such as rapamycin and metformin, with scored PubMed study lists.
 - [Longevity Review](https://longevityfrontier.co/): Evidence-graded catalog of 55 longevity interventions (G1-G7 on human clinical outcomes), live ClinicalTrials.gov tracker, and free browser-side Levine PhenoAge calculator.
 
+## Courses
+- [The Longevity Blueprint (Longevity Life Academy)](https://longevitylifeacademy.pages.dev/): An 18-week live course in which students build a personal longevity protocol from their own data, CGM glucose curves, bloodwork, body composition and wearable metrics, and finish with a written protocol they keep. An Abbott Lingo continuous glucose monitor is included. Instructors include Natalie Blackbourne, Courtney Donofrio and Amy Jamieson of UC Santa Barbara; Julie Gibson Clark, ranked #2 on the Rejuvenation Olympics for slowest measured aging pace, is founding faculty.
+
 ## Forums
 - [VitaDao Discord](https://discord.com/invite/3S3ftnmZYD)
 - [Lifespan.io Discord](https://discord.com/invite/4gNG9q4)

@@ -28,6 +28,8 @@ An [awesome](https://github.com/sindresorhus/awesome) list of longevity resource
 - [Longevity Marketcap Newsletter](https://sub.longevitymarketcap.com/)
 - [Longevity Protocols](https://longevity-protocols.com/) 
 - [PeptidePlaza](https://peptideplaza.com/): A free, PubMed-sourced reference covering 50+ research peptides, dosing/reconstitution guidance, and a community-vetted vendor directory.
+- [Biohacker Wiki](https://biohackerwiki.com): Open wiki grading the human evidence for supplements, lifestyle protocols and drugs such as rapamycin and metformin, with scored PubMed study lists.
+- [Longevity Review](https://longevityfrontier.co/): Evidence-graded catalog of 55 longevity interventions (G1-G7 on human clinical outcomes), live ClinicalTrials.gov tracker, and free browser-side Levine PhenoAge calculator.
 
 ## Forums
 - [VitaDao Discord](https://discord.com/invite/3S3ftnmZYD)
@@ -67,3 +69,5 @@ An [awesome](https://github.com/sindresorhus/awesome) list of longevity resource
     - [Age Associated Cancer Genome](https://github.com/maglab/Age-associated_cancer_genome): Supplementary figures, supplementary tables, and custom scripts used for the following article: [An integrative analysis of the age-associated multi-omic landscape across cancers](https://www.nature.com/articles/s41467-021-22560-y).
 
 - [Open Wearables](https://github.com/the-momentum/open-wearables): Self-hosted platform to unify wearable data through one AI-ready API.
+
+- [Longevity World Cup](https://github.com/nopara73/LongevityWorldCup): Open-source healthspan competition platform with biological-age calculators, public leaderboards, athlete profiles, and transparent ranking data.

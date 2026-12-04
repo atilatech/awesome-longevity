@@ -27,6 +27,13 @@ An [awesome](https://github.com/sindresorhus/awesome) list of longevity resource
 - [Longevity.technology](https://longevity.technology/)
 - [Longevity Marketcap Newsletter](https://sub.longevitymarketcap.com/)
 - [Longevity Protocols](https://longevity-protocols.com/) 
+- [Hacked Self](https://www.hackedself.com/): evidence-first biohacking blog - protocols, supplement-stack audits, and cost-per-session math with n=1 caveats.
+- [PeptidePlaza](https://peptideplaza.com/): A free, PubMed-sourced reference covering 50+ research peptides, dosing/reconstitution guidance, and a community-vetted vendor directory.
+- [Biohacker Wiki](https://biohackerwiki.com): Open wiki grading the human evidence for supplements, lifestyle protocols and drugs such as rapamycin and metformin, with scored PubMed study lists.
+- [Longevity Review](https://longevityfrontier.co/): Evidence-graded catalog of 55 longevity interventions (G1-G7 on human clinical outcomes), live ClinicalTrials.gov tracker, and free browser-side Levine PhenoAge calculator.
+
+## Courses
+- [The Longevity Blueprint (Longevity Life Academy)](https://longevitylifeacademy.pages.dev/): An 18-week live course in which students build a personal longevity protocol from their own data, CGM glucose curves, bloodwork, body composition and wearable metrics, and finish with a written protocol they keep. An Abbott Lingo continuous glucose monitor is included. Instructors include Natalie Blackbourne, Courtney Donofrio and Amy Jamieson of UC Santa Barbara; Julie Gibson Clark, ranked #2 on the Rejuvenation Olympics for slowest measured aging pace, is founding faculty.
 
 ## Forums
 - [VitaDao Discord](https://discord.com/invite/3S3ftnmZYD)
@@ -70,3 +77,4 @@ An [awesome](https://github.com/sindresorhus/awesome) list of longevity resource
 - [Open Wearables](https://github.com/the-momentum/open-wearables): Self-hosted platform to unify wearable data through one AI-ready API.
 
 - [Canine geroscience toolkit](https://github.com/w0lph/k9): Open data and agent tools for aging research in companion dogs: a versioned corpus of the canine aging literature, the FDA CVM FOI summaries for dog products as a dataset with quote-grounded pharmacokinetic and safety extractions, an MCP server (`dog-geroscience-mcp`) with dog-specific tools, and a grounded question set for evaluating models.
+- [Longevity World Cup](https://github.com/nopara73/LongevityWorldCup): Open-source healthspan competition platform with biological-age calculators, public leaderboards, athlete profiles, and transparent ranking data.

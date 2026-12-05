@@ -53,6 +53,7 @@ An [awesome](https://github.com/sindresorhus/awesome) list of longevity resource
 
 ## Tools
 
+- [LabSlope Healthspan & Longevity Calculator](https://labslope.com/longevity-calculator): Free, zero-upload browser calculator for functional age and 28 healthspan milestones using VO2 max (FRIEND/ACSM), 30-second sit-to-stand, grip strength, local Apple Health `export.zip` parsing, and Levine PhenoAge calibration. No signup.
 - [Peptide Calculator Pro](https://peptidecalculatorpro.org/): Free, browser-based calculators for peptide reconstitution, dosing, multi-peptide blends, molecular weight and net charge. No signup.
 
 ## Code

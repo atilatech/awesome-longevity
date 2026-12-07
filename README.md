@@ -8,6 +8,7 @@ An [awesome](https://github.com/sindresorhus/awesome) list of longevity resource
 - [Loyal for Dogs](https://loyalfordogs.com/): A clinical-stage veterinary medicine company. Aims to improve the healthspan (quality of life) and lifespan (years of life) of dogs.
 - [LessDeath](https://www.lessdeath.org/): An organisation focused on education, training and career guidance.
 - [DeepDNA](https://deepdna.ai): European AI-powered DNA analysis platform providing personalized health, nutrition, and pharmacogenomic insights from consumer genetic data.
+- [Indaga AI](https://indaga.ai): AI-native health-data software that reads your whole genome or a DNA test's raw data file into a cited, honest wellness report. Hosted in the Netherlands (EU).
 
 ## Job Portals
 - [Longevity List](https://longevitylist.com/): Find jobs, companies, and investors in the longevity industry

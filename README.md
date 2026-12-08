@@ -56,6 +56,8 @@ An [awesome](https://github.com/sindresorhus/awesome) list of longevity resource
 
 - [Peptide Calculator Pro](https://peptidecalculatorpro.org/): Free, browser-based calculators for peptide reconstitution, dosing, multi-peptide blends, molecular weight and net charge. No signup.
 
+- [PeptideCompare.co](https://peptidecompare.co/): Free comparison of what US online clinics charge for prescribed peptide and NAD+ therapies (sermorelin, NAD+, BPC-157, GHK-Cu and others), each price copied from the clinic's own page with the day it was read, and where each compound stands with the FDA in the FDA's own words.
+
 ## Code
 
 - [Methyl Clock](https://github.com/isglobal-brge/methylclock): This package allows the estimation of chronological and gestational DNA methylation (DNAm) age as well as biological age using different methylation clocks.

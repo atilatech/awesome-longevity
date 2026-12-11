@@ -68,6 +68,8 @@ An [awesome](https://github.com/sindresorhus/awesome) list of longevity resource
 
 - [Mouse Epigenetic Clock](https://github.com/EpigenomeClock/MouseEpigeneticClock): Using the code provided here you are able to predict the age of a mouse using methylation information at 329 CpG sites.
 
+- [Cureboard open problems](https://github.com/cureboardhq/problems): Open benchmarks on public data, including reading age from blood DNA methylation, with frozen train/test splits and a leaderboard scored by GitHub Actions.
+
 - [Age Associated Cancer Genome](https://github.com/maglab/Age-associated_cancer_genome): Supplementary figures, supplementary tables, and custom scripts used for the following article: [An integrative analysis of the age-associated multi-omic landscape across cancers](https://www.nature.com/articles/s41467-021-22560-y).
 
 - [Altum Age](https://github.com/rsinghlab/AltumAge): [A pan-tissue DNA methylation epigenetic clock based on deep learning](https://www.nature.com/articles/s41514-022-00085-y).

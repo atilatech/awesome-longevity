@@ -58,6 +58,8 @@ An [awesome](https://github.com/sindresorhus/awesome) list of longevity resource
 
 - [PastNoise Longevity Calculators](https://pastnoise.com/tools): Six free, evidence-backed browser calculators for VO2 Max, Zone 2 heart rate, 90-minute sleep cycles, creatine dosing, caffeine cutoff, and Galpin hydration, paired with PubMed and primary-voice lecture references.
 
+- [Health Vietnam Clinical & Longevity Calculators](https://healthvietnam.com/en/tools): 16 free, browser-private calculators covering CKD-EPI 2021 eGFR, FIB-4 liver fibrosis, HOMA-IR insulin resistance, HbA1c/eAG, lipid ratios, blood pressure, sleep, and WHO Asia-Pacific BMI/TDEE with canonical citations.
+
 ## Code
 
 - [Methyl Clock](https://github.com/isglobal-brge/methylclock): This package allows the estimation of chronological and gestational DNA methylation (DNAm) age as well as biological age using different methylation clocks.

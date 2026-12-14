@@ -56,6 +56,8 @@ An [awesome](https://github.com/sindresorhus/awesome) list of longevity resource
 
 - [Peptide Calculator Pro](https://peptidecalculatorpro.org/): Free, browser-based calculators for peptide reconstitution, dosing, multi-peptide blends, molecular weight and net charge. No signup.
 
+- [PastNoise Longevity Calculators](https://pastnoise.com/tools): Six free, evidence-backed browser calculators for VO2 Max, Zone 2 heart rate, 90-minute sleep cycles, creatine dosing, caffeine cutoff, and Galpin hydration, paired with PubMed and primary-voice lecture references.
+
 ## Code
 
 - [Methyl Clock](https://github.com/isglobal-brge/methylclock): This package allows the estimation of chronological and gestational DNA methylation (DNAm) age as well as biological age using different methylation clocks.

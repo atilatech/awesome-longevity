@@ -55,6 +55,7 @@ An [awesome](https://github.com/sindresorhus/awesome) list of longevity resource
 ## Tools
 
 - [Peptide Calculator Pro](https://peptidecalculatorpro.org/): Free, browser-based calculators for peptide reconstitution, dosing, multi-peptide blends, molecular weight and net charge. No signup.
+- [BodyMaxxing PhenoAge Calculator](https://bodymaxxing.org/biological-age-calculator): Free browser calculator for biological age and 10-year mortality score using the Levine et al. (2018) PhenoAge equation from standard CBC/CMP bloodwork markers, plus US Navy body-fat and waist-to-height estimates. Also exposed to AI agents via an open-source MCP server ([source](https://github.com/FlicLabs/bodymaxxing-mcp)). No signup; informational, not medical advice.
 
 ## Code
 

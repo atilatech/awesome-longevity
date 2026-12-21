@@ -58,6 +58,8 @@ An [awesome](https://github.com/sindresorhus/awesome) list of longevity resource
 
 - [PastNoise Longevity Calculators](https://pastnoise.com/tools): Six free, evidence-backed browser calculators for VO2 Max, Zone 2 heart rate, 90-minute sleep cycles, creatine dosing, caffeine cutoff, and Galpin hydration, paired with PubMed and primary-voice lecture references.
 
+- [epigenics Research](https://research.epigenics.eu): Free study database on supplements, longevity ingredients and lifestyle: one page per question with an evidence level and the strongest human studies behind it. German with English summaries, also available as an MCP endpoint for AI assistants. Run by the supplement maker epigenics.
+
 ## Code
 
 - [Methyl Clock](https://github.com/isglobal-brge/methylclock): This package allows the estimation of chronological and gestational DNA methylation (DNAm) age as well as biological age using different methylation clocks.

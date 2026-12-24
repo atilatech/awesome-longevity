@@ -58,6 +58,8 @@ An [awesome](https://github.com/sindresorhus/awesome) list of longevity resource
 
 - [PastNoise Longevity Calculators](https://pastnoise.com/tools): Six free, evidence-backed browser calculators for VO2 Max, Zone 2 heart rate, 90-minute sleep cycles, creatine dosing, caffeine cutoff, and Galpin hydration, paired with PubMed and primary-voice lecture references.
 
+- [Your Death Clock](https://yourdeathclock.com/life-expectancy-by-age/): Free, browser-local life expectancy and age-of-death calculator built on unmodified official U.S. SSA 2023, UK ONS 2022–2024, and UN World Population Prospects 2024 period life tables, with no accounts or server uploads.
+
 ## Code
 
 - [Methyl Clock](https://github.com/isglobal-brge/methylclock): This package allows the estimation of chronological and gestational DNA methylation (DNAm) age as well as biological age using different methylation clocks.

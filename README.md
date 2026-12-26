@@ -87,3 +87,4 @@ An [awesome](https://github.com/sindresorhus/awesome) list of longevity resource
 
 - [Canine geroscience toolkit](https://github.com/w0lph/k9): Open data and agent tools for aging research in companion dogs: a versioned corpus of the canine aging literature, the FDA CVM FOI summaries for dog products as a dataset with quote-grounded pharmacokinetic and safety extractions, an MCP server (`dog-geroscience-mcp`) with dog-specific tools, and a grounded question set for evaluating models.
 - [Longevity World Cup](https://github.com/nopara73/LongevityWorldCup): Open-source healthspan competition platform with biological-age calculators, public leaderboards, athlete profiles, and transparent ranking data.
+- [Longevity Ranges](https://github.com/Biokub/longevity-ranges): Open dataset of optimal and reference ranges for 156 blood biomarkers and 18 non-blood metrics, each with a cited source and verbatim quote. YAML, JSON, CSV and FHIR.

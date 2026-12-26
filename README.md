@@ -56,6 +56,8 @@ An [awesome](https://github.com/sindresorhus/awesome) list of longevity resource
 
 - [Peptide Calculator Pro](https://peptidecalculatorpro.org/): Free, browser-based calculators for peptide reconstitution, dosing, multi-peptide blends, molecular weight and net charge. No signup.
 
+- [PastNoise Longevity Calculators](https://pastnoise.com/tools): Six free, evidence-backed browser calculators for VO2 Max, Zone 2 heart rate, 90-minute sleep cycles, creatine dosing, caffeine cutoff, and Galpin hydration, paired with PubMed and primary-voice lecture references.
+
 - [PeptideCompare.co](https://peptidecompare.co/): Free comparison of what US online clinics charge for prescribed peptide and NAD+ therapies (sermorelin, NAD+, BPC-157, GHK-Cu and others), each price copied from the clinic's own page with the day it was read, and where each compound stands with the FDA in the FDA's own words.
 
 ## Code
@@ -69,6 +71,8 @@ An [awesome](https://github.com/sindresorhus/awesome) list of longevity resource
 - [mdozmorov/Aging](https://github.com/mdozmorov/Aging): Scripts and data files for the epigenomic enrichment analysis of age-associated differentially methylated regions, and genes changing their expression with age.
 
 - [Mouse Epigenetic Clock](https://github.com/EpigenomeClock/MouseEpigeneticClock): Using the code provided here you are able to predict the age of a mouse using methylation information at 329 CpG sites.
+
+- [Cureboard open problems](https://github.com/cureboardhq/problems): Open benchmarks on public data, including reading age from blood DNA methylation, with frozen train/test splits and a leaderboard scored by GitHub Actions.
 
 - [Age Associated Cancer Genome](https://github.com/maglab/Age-associated_cancer_genome): Supplementary figures, supplementary tables, and custom scripts used for the following article: [An integrative analysis of the age-associated multi-omic landscape across cancers](https://www.nature.com/articles/s41467-021-22560-y).
 

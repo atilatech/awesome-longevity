@@ -58,6 +58,8 @@ An [awesome](https://github.com/sindresorhus/awesome) list of longevity resource
 
 - [PastNoise Longevity Calculators](https://pastnoise.com/tools): Six free, evidence-backed browser calculators for VO2 Max, Zone 2 heart rate, 90-minute sleep cycles, creatine dosing, caffeine cutoff, and Galpin hydration, paired with PubMed and primary-voice lecture references.
 
+- [AI Health Export](https://apps.apple.com/us/app/ai-health-export/id6754156359): iPhone and iPad app that exports selected Apple Health metrics, including sleep and activity, to CSV for personal trend tracking.
+
 ## Code
 
 - [Methyl Clock](https://github.com/isglobal-brge/methylclock): This package allows the estimation of chronological and gestational DNA methylation (DNAm) age as well as biological age using different methylation clocks.

@@ -58,6 +58,8 @@ An [awesome](https://github.com/sindresorhus/awesome) list of longevity resource
 
 - [PastNoise Longevity Calculators](https://pastnoise.com/tools): Six free, evidence-backed browser calculators for VO2 Max, Zone 2 heart rate, 90-minute sleep cycles, creatine dosing, caffeine cutoff, and Galpin hydration, paired with PubMed and primary-voice lecture references.
 
+- [StackTrackr Calculators](https://stacktrackr.app/calculator): Free reconstitution and unit calculators with no sign-up. Enter the amount in the vial, the volume of water and your amount to get U-100 syringe units; includes a mg to units calculator and a printable syringe units chart. Arithmetic only, no dose recommendations.
+
 ## Code
 
 - [Methyl Clock](https://github.com/isglobal-brge/methylclock): This package allows the estimation of chronological and gestational DNA methylation (DNAm) age as well as biological age using different methylation clocks.

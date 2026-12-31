@@ -9,6 +9,7 @@ An [awesome](https://github.com/sindresorhus/awesome) list of longevity resource
 - [LessDeath](https://www.lessdeath.org/): An organisation focused on education, training and career guidance.
 - [DeepDNA](https://deepdna.ai): European AI-powered DNA analysis platform providing personalized health, nutrition, and pharmacogenomic insights from consumer genetic data.
 - [Indaga AI](https://indaga.ai): AI-native health-data software that reads your whole genome or a DNA test's raw data file into a cited, honest wellness report. Hosted in the Netherlands (EU).
+- [Unfinity](https://unfinity.co): Fee-inclusive US cash-pay blood work and longevity biomarker price comparison across 82 lab tests, 19 US providers (Quest, Labcorp, BioReference NY/NJ, Function Health, Superpower, Vitals Vault), a multi-test basket calculator, and an open CC BY 4.0 pricing dataset.
 
 ## Job Portals
 - [Longevity List](https://longevitylist.com/): Find jobs, companies, and investors in the longevity industry

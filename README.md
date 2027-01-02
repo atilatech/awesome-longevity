@@ -21,6 +21,7 @@ An [awesome](https://github.com/sindresorhus/awesome) list of longevity resource
 
 - [Long Hack Hackathon](https://longhack.org/hackathon), January 21-23, 2022: A longevity-focused hackathon. 
 - [Aging Conferences (agingbiotech.info)](https://agingbiotech.info/conferences/): A spreadsheet of aging conferences.
+- [HealthMeetups Longevity Conferences](https://healthmeetups.com/conferences/longevity/): Open calendar of longevity and healthy aging conferences (including ARDD and Unlock Healthy Longevity) and local meetups, with free .ics feeds.
 
 ## Blogs
 - [Lifespan.io](https://www.lifespan.io/news-main/)
